@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Datos de Persona" android:textSize="20sp" android:textStyle="bold"
+            android:textColor="#6200EE" android:layout_marginBottom="16dp"/>
+
+        <EditText android:id="@+id/edtNombre" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Nombre completo"
+            android:inputType="textPersonName" android:layout_marginBottom="12dp"/>
+
+        <EditText android:id="@+id/edtDUI" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="DUI (00000000-0)"
+            android:inputType="text" android:layout_marginBottom="12dp"/>
+
+        <EditText android:id="@+id/edtFechaNacimiento" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Fecha de nacimiento"
+            android:focusable="false" android:clickable="true"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Género:" android:textStyle="bold" android:layout_marginBottom="4dp"/>
+        <Spinner android:id="@+id/spinnerGenero" android:layout_width="match_parent"
+            android:layout_height="48dp" android:layout_marginBottom="12dp"/>
+
+        <EditText android:id="@+id/edtPeso" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Peso (kg)"
+            android:inputType="numberDecimal" android:layout_marginBottom="12dp"/>
+
+        <EditText android:id="@+id/edtAltura" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Altura (m)"
+            android:inputType="numberDecimal" android:layout_marginBottom="20dp"/>
+
+        <Button android:id="@+id/btnGuardar" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Guardar"
+            android:backgroundTint="#6200EE" android:onClick="guardar"
+            android:layout_marginBottom="8dp"/>
+
+        <Button android:id="@+id/btnCancelar" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Cancelar"
+            android:backgroundTint="#E53935" android:onClick="cancelar"/>
+    </LinearLayout>
+</ScrollView>
